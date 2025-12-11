@@ -25,7 +25,7 @@ const CATEGORIES = [
   { id: 7, name: "Others" },
 ];
 
-const EXPANSES = [
+const EXPENSES = [
   {
     id: 1,
     user_id: 1,
@@ -69,4 +69,4 @@ const JWT_TOKENS = [
   },
 ];
 
-export { CATEGORIES, USERS, EXPANSES, JWT_TOKENS };
+export { CATEGORIES, USERS, EXPENSES, JWT_TOKENS };
